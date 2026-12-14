@@ -35,8 +35,8 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("OpenIDEA_${pkgver}_amd64.deb")
 source=(
-  "OpenIDEA_${pkgver}_amd64.deb::https://github.com/l0ng-ai/openidea/releases/download/v${pkgver}/OpenIDEA_${pkgver}_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/l0ng-ai/openidea/v${pkgver}/LICENSE"
+  "OpenIDEA_${pkgver}_amd64.deb::https://github.com/l0ng-ai/openidea/releases/download/v0.1.60/OpenIDEA_0.1.60_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/l0ng-ai/openidea/v0.1.60/LICENSE"
 )
 sha256sums=(
   '79b9ea2c2ed1af1da16a66b378aa0c83a7fadeb63e86e7d472610e94fc9f06a1'
