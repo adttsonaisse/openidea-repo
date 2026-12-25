@@ -2,7 +2,7 @@
 # Repack dari .deb resmi upstream (l0ng-ai/openidea). Tidak memakai debtap dan tidak build dari source.
 
 pkgname=openidea-bin
-pkgver=0.1.62
+pkgver=0.1.63
 pkgrel=1
 pkgdesc='Fast native Rust + Tauri IDE inspired by IntelliJ IDEA (repack dari .deb resmi OpenIDEA)'
 arch=('x86_64')
@@ -35,11 +35,11 @@ optdepends=(
 options=('!strip' '!debug')
 noextract=("OpenIDEA_${pkgver}_amd64.deb")
 source=(
-  "OpenIDEA_${pkgver}_amd64.deb::https://github.com/l0ng-ai/openidea/releases/download/v0.1.62/OpenIDEA_0.1.62_amd64.deb"
-  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/l0ng-ai/openidea/v0.1.62/LICENSE"
+  "OpenIDEA_${pkgver}_amd64.deb::https://github.com/l0ng-ai/openidea/releases/download/v0.1.63/OpenIDEA_0.1.63_amd64.deb"
+  "${pkgname}-${pkgver}-LICENSE::https://raw.githubusercontent.com/l0ng-ai/openidea/v0.1.63/LICENSE"
 )
 sha256sums=(
-  '12b67d2bb57a7b80d8e6995c976f610a1c499d4b5609cf3b80ec214e9d7d8b56'
+  '873c9236d6f0f5695ccb57795be092bd26a37bebaef7bb0243363eb0f8b3b63b'
   'cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30'
 )
 
